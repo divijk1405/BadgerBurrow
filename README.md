@@ -25,7 +25,7 @@ The app was developed and tested using **Expo Go** (scan-to-run on a physical de
 The root `App` component listens for Firebase auth state:
 
 - If logged out → **Sign In / Sign Up**
-- If logged in → **Home**, with navigation to **Listings**, **Study Groups**, **Events**, and **Account** :contentReference[oaicite:5]{index=5}
+- If logged in → **Home**, with navigation to **Listings**, **Study Groups**, **Events**, and **Account**
 
 Expo registers the app through `registerRootComponent(App)` so it runs correctly in **Expo Go** or a native build.
 
